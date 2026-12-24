@@ -1,9 +1,9 @@
 #!/bin/sh
 set -e
 
-BASE="https://raw.githubusercontent.com/tarekzoka/TiviMateE2/refs/heads/main"
-IPK="enigma2-plugin-extensions-tivimatee2_1.0.14_all.ipk"
-DEB="enigma2-plugin-extensions-tivimatee2_1.0.14_all.deb"
+BASE="https://raw.githubusercontent.com/tarek1902/ipaudio7-islam-slama/refs/heads/main"
+IPK="ipaudio7_3.13_arm.ipk"
+DEB="ipaudio7_3.13_arm.deb"
 
 if command -v opkg >/dev/null 2>&1; then
     wget -qO "/tmp/$IPK" "$BASE/$IPK"

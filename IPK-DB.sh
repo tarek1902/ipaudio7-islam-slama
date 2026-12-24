@@ -2,8 +2,8 @@
 set -e
 
 BASE="https://raw.githubusercontent.com/tarek1902/ipaudio7-islam-slama/refs/heads/main"
-IPK="ipaudio7_3.13_arm.ipk"
-DEB="ipaudio7_3.13_arm.deb"
+IPK="ipaudio7_3.9_arm.ipk"
+DEB="ipaudio7_3.9_arm.deb"
 
 if command -v opkg >/dev/null 2>&1; then
     wget -qO "/tmp/$IPK" "$BASE/$IPK"
